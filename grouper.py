@@ -337,7 +337,7 @@ def run_generation():
 
 # main ui
 root = tk.Tk()
-root.title("Group Rotation Generator")
+root.title("group rotation generator")
 root.geometry("1000x750")
 
 ttk.Label(root, text="Enter People").pack()
@@ -361,8 +361,7 @@ ttk.Button(controls, text="Remove Last", command=remove_row).pack(side="left", p
 ttk.Button(controls, text="Import CSV", command=import_csv).pack(side="left", padx=5)
 ttk.Button(controls, text="Paste Excel", command=import_pasted_text).pack(side="left", padx=5)
 
-# default rows
-for _ in range(10):
+for _ in range(4):
     add_row()
 
 # settings
